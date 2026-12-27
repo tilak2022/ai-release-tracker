@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07080d" />
+    <meta
+      name="description"
+      content="Daily AI Release Tracker curated by @TlxkVoid. Verified 2026 model launches, agent frameworks, benchmarks, robotics, and compute releases."
+    />
+    <meta property="og:title" content="Daily AI Release Tracker" />
+    <meta property="og:description" content="A curated 2026 feed of verified AI and frontier-tech releases, by @TlxkVoid." />
+    <meta property="og:image" content="https://tilak2022.github.io/ai-release-tracker/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Daily AI Release Tracker</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="#feed">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>
+            <strong>Daily AI Release Tracker</strong>
+            <small>Curated by <span class="handle">@TlxkVoid</span></small>
+          </span>
+        </a>
+        <a class="btn btn-follow" href="https://x.com/TlxkVoid" target="_blank" rel="noopener noreferrer">
+          Follow @TlxkVoid on X
+        </a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <p class="eyebrow">2026 frontier feed</p>
+        <h1>What shipped. Why it matters.</h1>
+        <p class="lede">
+          A bookmarkable tracker of notable AI model launches, agent frameworks, benchmarks, robotics, and compute releases.
+          Every item links to an official announcement or primary source.
+        </p>
+        <div class="hero-meta" id="hero-meta"></div>
+      </section>
+
+      <section class="toolbar" aria-label="Search and filters">
+        <label class="search">
+          <span class="sr-only">Search releases</span>
+          <input id="search" type="search" placeholder="Search models, labs, takeaways…" autocomplete="off" />
+        </label>
+
+        <div class="view-row" role="tablist" aria-label="Feed views">
+          <button class="chip is-active" type="button" data-view="feed" role="tab" aria-selected="true">Feed</button>
+          <button class="chip" type="button" data-view="saved" role="tab" aria-selected="false">Saved <span id="saved-count">0</span></button>
+          <button class="chip" type="button" id="sort-toggle" aria-pressed="false">Sort: Newest</button>
+          <button class="chip" type="button" id="refresh-feed">Refresh feed</button>
+          <button class="chip chip-accent" type="button" id="open-suggest">Suggest a release</button>
+        </div>
+
+        <div class="filter-block">
+          <p class="filter-label">Lab</p>
+          <div class="chip-row" id="lab-filters" role="group" aria-label="Filter by lab"></div>
+        </div>
+        <div class="filter-block">
+          <p class="filter-label">Category</p>
+          <div class="chip-row" id="category-filters" role="group" aria-label="Filter by category"></div>
+        </div>
+      </section>
+
+      <p class="status-line" id="status-line" role="status"></p>
+      <section class="feed" id="feed" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>
+          Curated by <a href="https://x.com/TlxkVoid" target="_blank" rel="noopener noreferrer">@TlxkVoid</a>.
+          Benchmarks are quoted from the linked source. Impact is this tracker’s editorial ranking, not a lab score.
+        </p>
+        <a class="btn btn-follow" href="https://x.com/TlxkVoid" target="_blank" rel="noopener noreferrer">
+          Follow @TlxkVoid on X
+        </a>
+      </div>
+    </footer>
+
+    <div class="compare-bar" id="compare-bar" hidden>
+      <div class="wrap compare-bar-inner">
+        <p id="compare-bar-text">Select 2–3 releases to compare</p>
+        <div class="compare-bar-actions">
+          <button class="btn btn-ghost" type="button" id="clear-compare">Clear</button>
+          <button class="btn btn-primary" type="button" id="open-compare" disabled>Compare</button>
+        </div>
+      </div>
+    </div>
+
+    <dialog class="sheet" id="compare-dialog" aria-labelledby="compare-title">
+      <div class="sheet-head">
+        <h2 id="compare-title">Quick compare</h2>
+        <button class="icon-btn" type="button" data-close="compare-dialog" aria-label="Close compare">Close</button>
+      </div>
+      <div class="compare-grid" id="compare-grid"></div>
+    </dialog>
+
+    <dialog class="sheet" id="suggest-dialog" aria-labelledby="suggest-title">
+      <div class="sheet-head">
+        <h2 id="suggest-title">Suggest a release</h2>
+        <button class="icon-btn" type="button" data-close="suggest-dialog" aria-label="Close suggestion form">Close</button>
+      </div>
+      <p class="sheet-note">
+        This form stays on your device. It can add the item to your local tracker, or open a pre-filled post to
+        <a href="https://x.com/TlxkVoid" target="_blank" rel="noopener noreferrer">@TlxkVoid</a> on X. Nothing is sent to a server.
+      </p>
+      <form id="suggest-form" class="suggest-form">
+        <label>Release name <input name="title" required maxlength="120" /></label>
+        <label>Lab <input name="lab" required maxlength="60" /></label>
+        <label>
+          Category
+          <select name="category" required>
+            <option>Models</option>
+            <option>Agents</option>
+            <option>Robotics &amp; Physical AI</option>
+            <option>Benchmarks</option>
+            <option>Hardware/Compute</option>
+            <option>Open Source</option>
+          </select>
+        </label>
+        <label>Release date <input name="date" type="date" required /></label>
+        <label>Why it matters <textarea name="why" required maxlength="280" rows="3"></textarea></label>
+        <label>Source URL <input name="source" type="url" required placeholder="https://" /></label>
+        <p class="form-error" id="suggest-error" hidden></p>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit" value="local">Add to my tracker</button>
+          <button class="btn btn-ghost" type="submit" value="x">Prepare X post</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
