@@ -1,0 +1,636 @@
+{
+  "updated": "2026-12-27",
+  "curator": "@TlxkVoid",
+  "note": "Curated from official announcements and primary sources. Benchmark figures are the lab's or benchmark owner's reported numbers. Impact is an editorial ranking for this tracker.",
+  "releases": [
+    {
+      "id": "figure-the-loop",
+      "title": "The Loop",
+      "lab": "Figure",
+      "category": "Robotics & Physical AI",
+      "date": "2026-12-22",
+      "impact": 4,
+      "capability": "400 humanoids share real-world trial data and receive updated policies over the air",
+      "why": "Figure opened a 400-robot facility that uploads dishwasher-task experience every five minutes and pushes retrained policies back to the fleet.",
+      "highlights": [
+        "400 Figure robots run continuously on sink and dishwasher stations",
+        "Every five minutes the fleet uploads successes and failures to one place",
+        "Updated policies are sent back to the robots over the air"
+      ],
+      "sourceUrl": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "sourceLabel": "Figure announcement"
+    },
+    {
+      "id": "claude-opus-sonnet-56",
+      "title": "Claude Opus 5.6 and Sonnet 5.6",
+      "lab": "Anthropic",
+      "category": "Models",
+      "date": "2026-12-21",
+      "impact": 5,
+      "capability": "Stronger coding, vision, and spatial work, with Sonnet 5.6 as the free default",
+      "why": "Anthropic's latest generally available pair improves coding, analysis, and visual work, and brings Sonnet 5.6 to free Claude accounts.",
+      "highlights": [
+        "Opus 5.6: $4 / $20 per million input/output tokens, same as Opus 5.5",
+        "Sonnet 5.6: $2 / $10 per million tokens, and the new Free-plan default",
+        "Available on the Claude API, AWS, Google Cloud, and Microsoft Foundry"
+      ],
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "sourceLabel": "Anthropic announcement"
+    },
+    {
+      "id": "gemini-helium",
+      "title": "Gemini Helium",
+      "lab": "Google DeepMind",
+      "category": "Models",
+      "date": "2026-12-18",
+      "impact": 4,
+      "capability": "High-volume coding and parallel subagents at lower latency and cost",
+      "why": "Google shipped a speed-and-efficiency Gemini for high-volume workflows, priced at $1.50 / $7.50 per million tokens with a 1M-token context window.",
+      "highlights": [
+        "Google says Helium matches Hydrogen's top intelligence score with over 40% fewer output tokens",
+        "Artificial Analysis Intelligence Index v5.1 score of 55 at xhigh, per Google",
+        "Rolling out in the Gemini API, AI Studio, Antigravity, and the Gemini app"
+      ],
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "sourceLabel": "Google announcement"
+    },
+    {
+      "id": "deepseek-v41-flash-1214",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "lab": "DeepSeek",
+      "category": "Open Source",
+      "date": "2026-12-14",
+      "impact": 3,
+      "capability": "Open-weight Flash update aimed at longer agent tasks and parallel tool calls",
+      "why": "DeepSeek released an MIT-licensed Flash update for longer agent work, with API prices unchanged.",
+      "highlights": [
+        "Live on DeepSeek web, app, and API",
+        "Weights published on Hugging Face and ModelScope",
+        "DeepSeek says parallel tool calls cut end-to-end task time"
+      ],
+      "sourceUrl": "https://api-docs.deepseek.com/news/news261214/",
+      "sourceLabel": "DeepSeek release note"
+    },
+    {
+      "id": "gpt-63-astra",
+      "title": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "category": "Models",
+      "date": "2026-12-11",
+      "impact": 5,
+      "capability": "Native audio and video understanding, plus persistent mode for long independent work",
+      "why": "OpenAI's current flagship can perceive motion and sound directly, and persistent mode lets it keep working on one request for hours.",
+      "highlights": [
+        "OpenAI reports 67.3% on Terminal-Bench 4.1 and 89.6% on Vals Code Migration",
+        "API price unchanged from GPT-6.2 Astra: $8 input, $0.40 cached input, $40 output per million tokens",
+        "Persistent mode in the Responses API is in beta, with up to 24 hours on a request"
+      ],
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "sourceLabel": "OpenAI announcement"
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "title": "Qwen4-35B-A3B",
+      "lab": "Qwen",
+      "category": "Open Source",
+      "date": "2026-12-04",
+      "impact": 4,
+      "capability": "Apache 2.0 multimodal MoE with a native 1M-token context window",
+      "why": "The first open Qwen4 model puts a long-context multimodal mixture-of-experts on Hugging Face under Apache 2.0.",
+      "highlights": [
+        "About 35B total parameters and about 3B activated, plus n-gram embeddings",
+        "Native text, image, and video input",
+        "Day-0 support noted by Hugging Face for transformers, vLLM, SGLang, and llama.cpp"
+      ],
+      "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "sourceLabel": "Qwen model card"
+    },
+    {
+      "id": "arc-prize-2026",
+      "title": "ARC Prize 2026 results",
+      "lab": "ARC Prize",
+      "category": "Benchmarks",
+      "date": "2026-12-04",
+      "impact": 4,
+      "capability": "Open-source teams crossed 85% on ARC-AGI-2; ARC-AGI-3 remained unsolved at the grand-prize bar",
+      "why": "Four teams cleared 85% on the private ARC-AGI-2 set, while Tufa Labs led ARC-AGI-3 at 72.56% and the $700k grand prize stayed unclaimed.",
+      "highlights": [
+        "Yi-Chia Chen @ Fields Model scored 91.25% on ARC-AGI-2",
+        "Tufa Labs scored 72.56% on ARC-AGI-3",
+        "Winning solutions were released as open source"
+      ],
+      "sourceUrl": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "sourceLabel": "ARC Prize results"
+    },
+    {
+      "id": "gemini-4-neon",
+      "title": "Gemini 4 Neon",
+      "lab": "Google DeepMind",
+      "category": "Models",
+      "date": "2026-11-18",
+      "impact": 4,
+      "capability": "Frontier Gemini aimed at fast end-to-end software, knowledge, and science work",
+      "why": "Neon brought Gemini 4 capability to a faster task-completion model with a 1M-token context window.",
+      "highlights": [
+        "Google reports an Artificial Analysis Intelligence Index score of 61 at xhigh",
+        "Priced at $3 / $15 per million input/output tokens",
+        "1 million-token context window"
+      ],
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "sourceLabel": "Google announcement"
+    },
+    {
+      "id": "gpt-62-astra-sol",
+      "title": "GPT-6.2 Astra and Sol",
+      "lab": "OpenAI",
+      "category": "Models",
+      "date": "2026-11-17",
+      "impact": 4,
+      "capability": "More efficient professional work, with lower Astra token prices than GPT-6 Astra",
+      "why": "OpenAI's 6.2 pair targeted cleaner professional documents, code, and scientific terminal work at lower cost per task.",
+      "highlights": [
+        "GPT-6.2 Astra API: $8 input, $0.40 cached input, $40 output per million tokens",
+        "GPT-6.2 Sol API: $2 input, $0.10 cached input, $10 output per million tokens",
+        "Available in ChatGPT Work, Codex, and the OpenAI API"
+      ],
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "sourceLabel": "OpenAI announcement"
+    },
+    {
+      "id": "claude-fable-mythos-52",
+      "title": "Claude Fable 5.2 and Mythos 5.2",
+      "lab": "Anthropic",
+      "category": "Models",
+      "date": "2026-11-09",
+      "impact": 5,
+      "capability": "Anthropic's top technical models, faster than 5.1 and priced at $8 / $40",
+      "why": "Fable 5.2 is the generally available version for daunting coding, finance, and science work; Mythos 5.2 stays in trusted-access programs.",
+      "highlights": [
+        "Anthropic says outputs are up to 30% faster than Fable 5.1 and Mythos 5.1",
+        "Price cut to $8 / $40 per million input/output tokens",
+        "Anthropic reports 49.1% on FrontierCode 2.0 at xhigh effort"
+      ],
+      "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "sourceLabel": "Anthropic announcement"
+    },
+    {
+      "id": "nvidia-groot-2",
+      "title": "GR00T 2",
+      "lab": "NVIDIA",
+      "category": "Robotics & Physical AI",
+      "date": "2026-11-01",
+      "dateLabel": "November 2026",
+      "impact": 4,
+      "capability": "World-action robot model that predicts future video and actions together",
+      "why": "NVIDIA's GR00T 2 generation targets generalization across hands, grippers, and humanoids, including onboard whole-body control.",
+      "highlights": [
+        "NVIDIA reports 40% zero-shot success on 50 unseen tasks, rising to 95% after five demonstrations",
+        "GR00T 2 Lightning runs a prediction in 124 ms on a Unitree G1's Jetson Thor",
+        "Research page dates the release November 2026, without a day"
+      ],
+      "sourceUrl": "https://research.nvidia.com/labs/gear/gr00t-2/",
+      "sourceLabel": "NVIDIA GEAR page"
+    },
+    {
+      "id": "mistral-large-4",
+      "title": "Mistral Large 4 weights",
+      "lab": "Mistral",
+      "category": "Open Source",
+      "date": "2026-10-29",
+      "impact": 4,
+      "capability": "Open weights for Mistral's roughly 1-trillion-parameter multimodal flagship",
+      "why": "Mistral released weights for Large 4, also called Le Chonk, so developers can self-host the flagship.",
+      "highlights": [
+        "Natively multimodal mixture-of-experts, about 1 trillion total parameters",
+        "Weights on Hugging Face; also available in Mistral Studio and the API",
+        "Mistral Ecosystem Open-Weight License requires a separate license for model-as-a-service businesses"
+      ],
+      "sourceUrl": "https://mistral.ai/news/mistral-large-4-oss/",
+      "sourceLabel": "Mistral announcement"
+    },
+    {
+      "id": "tesla-optimus-production",
+      "title": "Optimus early production",
+      "lab": "Tesla",
+      "category": "Robotics & Physical AI",
+      "date": "2026-10-21",
+      "impact": 4,
+      "capability": "First production-quality Optimus bots from Tesla's Fremont high-volume lines",
+      "why": "Tesla's Q3 2026 update said Optimus production had begun in Fremont and that the current process is suitable for a commercial product.",
+      "highlights": [
+        "California Optimus status listed as Early Ramp",
+        "Tesla said the bots are the first production-quality units it has manufactured",
+        "Texas Optimus line listed as Construction"
+      ],
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+      "sourceLabel": "Tesla Q3 2026 update"
+    },
+    {
+      "id": "muse-spark-open",
+      "title": "Muse Spark Open",
+      "lab": "Meta",
+      "category": "Open Source",
+      "date": "2026-10-15",
+      "impact": 5,
+      "capability": "Open weights for an 816B multimodal MoE built for coding and long-horizon agents",
+      "why": "Meta released Muse Spark Open weights, a 1M-context model that takes text, image, video, and audio input.",
+      "highlights": [
+        "816B total parameters, 42B active",
+        "1M-token context window",
+        "Weights on Hugging Face, SageMaker, Google Cloud Model Garden, and Microsoft Foundry"
+      ],
+      "sourceUrl": "https://research.meta.ai/blog/muse-spark-open",
+      "sourceLabel": "Meta announcement"
+    },
+    {
+      "id": "gemini-4-argon",
+      "title": "Gemini 4 Argon",
+      "lab": "Google DeepMind",
+      "category": "Models",
+      "date": "2026-10-13",
+      "impact": 5,
+      "capability": "Gemini 4 frontier model for deep coding, science, and professional work",
+      "why": "Google made Gemini 4 Argon globally available, with a 1M unified token limit and an introductory $2 / $10 price.",
+      "highlights": [
+        "Google says Argon ranked #1 on the Vals Index at launch",
+        "Introductory price $2 / $10 per million tokens, with cached input 95% off",
+        "Available in the Gemini API, Antigravity, the Gemini app, and AI Mode for eligible subscribers"
+      ],
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+      "sourceLabel": "Google announcement"
+    },
+    {
+      "id": "claude-opus-55",
+      "title": "Claude Opus 5.5",
+      "lab": "Anthropic",
+      "category": "Models",
+      "date": "2026-09-22",
+      "impact": 4,
+      "capability": "Agentic coding and knowledge-work Opus, cheaper to run than Opus 5",
+      "why": "Anthropic said Opus 5.5 leads in agentic coding and knowledge work and costs 40% less to run than Opus 5 on typical workloads.",
+      "highlights": [
+        "Announced September 22, 2026 on Anthropic's models page",
+        "Positioned as a step up from Opus 5 for long-running agent work",
+        "Anthropic lists a 40% typical-workload cost reduction versus Opus 5"
+      ],
+      "sourceUrl": "https://www.anthropic.com/news/models",
+      "sourceLabel": "Anthropic models page"
+    },
+    {
+      "id": "gpt-6-sol-luna",
+      "title": "GPT-6 Sol and Luna",
+      "lab": "OpenAI",
+      "category": "Models",
+      "date": "2026-09-22",
+      "impact": 4,
+      "capability": "Faster, cheaper GPT-6 tiers trained with methods similar to GPT-6 Astra",
+      "why": "OpenAI expanded GPT-6 beyond Astra so everyday work could use the new generation at lower cost.",
+      "highlights": [
+        "API ids gpt-6-sol and gpt-6-luna",
+        "OpenAI said Sol and Luna API prices were cut 50% versus GPT-5.6 promotional pricing",
+        "Launched in ChatGPT Work and Codex; not in Chat at announcement"
+      ],
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+      "sourceLabel": "OpenAI announcement"
+    },
+    {
+      "id": "grok-47",
+      "title": "Grok 4.7",
+      "lab": "xAI",
+      "category": "Models",
+      "date": "2026-09-21",
+      "impact": 4,
+      "capability": "500k-context frontier model for coding, agents, and knowledge work",
+      "why": "xAI's September flagship kept Grok 4.6 pricing while adding a larger base model and longer reinforcement learning.",
+      "highlights": [
+        "API model grok-4.7 with a 500k context window",
+        "$2 / $6 per million input/output tokens below 200k prompt tokens",
+        "xAI reports 46.3% on CursorBench 4.0 at xHigh effort"
+      ],
+      "sourceUrl": "https://spacexsi.com/news/grok-4-7",
+      "sourceLabel": "xAI announcement"
+    },
+    {
+      "id": "gpt-6-astra",
+      "title": "GPT-6 Astra",
+      "lab": "OpenAI",
+      "category": "Models",
+      "date": "2026-09-03",
+      "impact": 5,
+      "capability": "GPT-6 flagship for computer use, browsing, software engineering, and professional work",
+      "why": "OpenAI began rolling out GPT-6 Astra as its most capable broadly deployed model, first to a limited set of organizations.",
+      "highlights": [
+        "API id gpt-6-astra; also planned for Microsoft Azure and AWS Bedrock",
+        "OpenAI reported 98% on FrontierMath Tier 4 and 99.9% on ARC-AGI-3",
+        "Safety overview dated September 3, 2026 calls it the first OpenAI model at Critical cyber capability"
+      ],
+      "sourceUrl": "https://openai.com/index/gpt-6-astra/",
+      "sourceLabel": "OpenAI announcement"
+    },
+    {
+      "id": "grok-46",
+      "title": "Grok 4.6",
+      "lab": "xAI",
+      "category": "Models",
+      "date": "2026-08-12",
+      "impact": 4,
+      "capability": "Long-running agents and more ambitious interactive and visual work",
+      "why": "Grok 4.6 followed 4.5 with a focus on staying with complex multi-step tasks, at the same $2 / $6 token price.",
+      "highlights": [
+        "500k context window on the xAI API",
+        "xAI reports an Artificial Analysis Intelligence Index score of 61, matching GPT-5.6 Sol in its comparison",
+        "Available in Cursor, Grok Build, and the API"
+      ],
+      "sourceUrl": "https://spacexsi.com/news/grok-4-6",
+      "sourceLabel": "xAI announcement"
+    },
+    {
+      "id": "grok-bot",
+      "title": "Grok Bot",
+      "lab": "xAI",
+      "category": "Agents",
+      "date": "2026-08-11",
+      "impact": 3,
+      "capability": "Durable AI teammates on a persistent cloud computer",
+      "why": "xAI shipped Grok Bot as always-on agent teammates with messaging, approvals, connectors, and routines.",
+      "highlights": [
+        "Listed in SpaceXSI developer release notes on August 11, 2026",
+        "Persistent cloud computer for ongoing work",
+        "Supports messaging, approvals, connectors, and routines"
+      ],
+      "sourceUrl": "https://docs.grok.com/developers/release-notes",
+      "sourceLabel": "SpaceXSI release notes"
+    },
+    {
+      "id": "mcp-2026-07-28",
+      "title": "MCP specification 2026-07-28",
+      "lab": "MCP",
+      "category": "Agents",
+      "date": "2026-07-28",
+      "impact": 5,
+      "capability": "Stateless protocol core so MCP servers can scale on ordinary HTTP",
+      "why": "The Model Context Protocol dropped the initialize handshake and session IDs, which is the plumbing a large share of agents use to reach tools.",
+      "highlights": [
+        "No protocol-level sessions; requests are self-describing",
+        "Mcp-Method and Mcp-Name headers for gateway routing",
+        "TypeScript, Python, Go, and C# SDKs updated with the spec"
+      ],
+      "sourceUrl": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+      "sourceLabel": "MCP blog"
+    },
+    {
+      "id": "claude-opus-5",
+      "title": "Claude Opus 5",
+      "lab": "Anthropic",
+      "category": "Models",
+      "date": "2026-07-24",
+      "impact": 4,
+      "capability": "Everyday Opus model near Fable 5 intelligence at half the price",
+      "why": "Opus 5 became the default on Claude Max and the strongest model on Claude Pro, aimed at long-running agents and professional work.",
+      "highlights": [
+        "Priced at $5 / $25 per million input/output tokens, same as Opus 4.8",
+        "Anthropic says it comes close to Fable 5 at half the price",
+        "Available the same day on the Claude API as claude-opus-5"
+      ],
+      "sourceUrl": "https://www.anthropic.com/news/claude-opus-5",
+      "sourceLabel": "Anthropic announcement"
+    },
+    {
+      "id": "gpt-56",
+      "title": "GPT-5.6 family",
+      "lab": "OpenAI",
+      "category": "Models",
+      "date": "2026-07-09",
+      "impact": 4,
+      "capability": "Sol, Terra, and Luna tiers, plus an ultra setting that coordinates multiple agents",
+      "why": "OpenAI's GPT-5.6 general availability pushed more useful work per token across ChatGPT, Codex, and the API.",
+      "highlights": [
+        "Sol is the flagship, Terra the balanced tier, Luna the cost-efficient tier",
+        "OpenAI reported GPT-5.6 Sol at 53.6 on Agents' Last Exam",
+        "July 30 update cut Luna's price 80% and Terra's price 20%"
+      ],
+      "sourceUrl": "https://openai.com/index/gpt-5-6/",
+      "sourceLabel": "OpenAI announcement"
+    },
+    {
+      "id": "grok-45",
+      "title": "Grok 4.5",
+      "lab": "xAI",
+      "category": "Models",
+      "date": "2026-07-08",
+      "impact": 4,
+      "capability": "Coding, agent, and knowledge-work model trained alongside Cursor",
+      "why": "Grok 4.5 reached the xAI API on July 8 at $2 / $6 per million tokens, then rolled to consumer Grok apps on July 22.",
+      "highlights": [
+        "API release notes date availability to July 8, 2026",
+        "EU API access listed on July 17",
+        "Consumer rollout on grok.com, X, iOS, and Android dated July 22"
+      ],
+      "sourceUrl": "https://docs.grok.com/developers/release-notes",
+      "sourceLabel": "SpaceXSI release notes"
+    },
+    {
+      "id": "claude-sonnet-5",
+      "title": "Claude Sonnet 5",
+      "lab": "Anthropic",
+      "category": "Models",
+      "date": "2026-06-30",
+      "impact": 3,
+      "capability": "Frontier Sonnet performance across coding, agents, and professional work",
+      "why": "Sonnet 5 gave Anthropic a scale model for coding and agents on the same day Fable 5 was set to return globally.",
+      "highlights": [
+        "Announced June 30, 2026",
+        "Anthropic describes frontier performance across coding, agents, and professional work at scale"
+      ],
+      "sourceUrl": "https://www.anthropic.com/news/models",
+      "sourceLabel": "Anthropic models page"
+    },
+    {
+      "id": "frontiermath-v2",
+      "title": "FrontierMath v2",
+      "lab": "Epoch AI",
+      "category": "Benchmarks",
+      "date": "2026-06-12",
+      "impact": 3,
+      "capability": "Corrected research-math benchmark with 338 problems",
+      "why": "Epoch AI's v2 update fixed errors in 42% of problems, so later FrontierMath scores sit on a cleaner set.",
+      "highlights": [
+        "123 Tier 1-3 problems and 12 Tier 4 problems corrected",
+        "5 Tier 1-3 problems and 7 Tier 4 problems removed",
+        "Full set: 295 Tier 1-3 problems and 43 Tier 4 problems"
+      ],
+      "sourceUrl": "https://epoch.ai/benchmarks/frontiermath-tiers-1-3-v2",
+      "sourceLabel": "Epoch AI benchmark page"
+    },
+    {
+      "id": "claude-fable-mythos-5",
+      "title": "Claude Fable 5 and Mythos 5",
+      "lab": "Anthropic",
+      "category": "Models",
+      "date": "2026-06-09",
+      "impact": 5,
+      "capability": "Mythos-class model released generally as Fable 5, with restricted Mythos 5",
+      "why": "Anthropic made its next-generation intelligence generally available as Fable 5, while Mythos 5 launched first through Project Glasswing.",
+      "highlights": [
+        "Both priced at $10 / $50 per million input/output tokens",
+        "Fable 5 available everywhere at launch; Mythos 5 restricted to Glasswing partners",
+        "Fable 5 queries on some high-risk topics fall back to Opus 4.8"
+      ],
+      "sourceUrl": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "sourceLabel": "Anthropic announcement"
+    },
+    {
+      "id": "gemini-35-flash",
+      "title": "Gemini 3.5 Flash",
+      "lab": "Google DeepMind",
+      "category": "Models",
+      "date": "2026-05-19",
+      "impact": 4,
+      "capability": "Frontier agent and coding performance in the Flash tier",
+      "why": "Google launched Gemini 3.5 with Flash first, putting an agent-focused model into the Gemini app, Search, and developer tools on day one.",
+      "highlights": [
+        "Google reports 76.2% on Terminal-Bench 2.1 and 83.6% on MCP Atlas",
+        "Google says output is 4 times faster than other frontier models",
+        "3.5 Pro was described as still in internal use at launch"
+      ],
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+      "sourceLabel": "Google announcement"
+    },
+    {
+      "id": "deepseek-v4-preview",
+      "title": "DeepSeek-V4 Preview",
+      "lab": "DeepSeek",
+      "category": "Open Source",
+      "date": "2026-04-24",
+      "impact": 5,
+      "capability": "Open-weight V4 models with 1M context as the default",
+      "why": "DeepSeek open-sourced V4 Preview and made million-token context the default across its official services.",
+      "highlights": [
+        "V4-Pro: 1.6T total / 49B active parameters",
+        "V4-Flash: 284B total / 13B active parameters",
+        "API models deepseek-v4-pro and deepseek-v4-flash"
+      ],
+      "sourceUrl": "https://www.deepseek.com/en/news/v4-preview/",
+      "sourceLabel": "DeepSeek announcement"
+    },
+    {
+      "id": "qwen36-35b-a3b",
+      "title": "Qwen3.6-35B-A3B",
+      "lab": "Qwen",
+      "category": "Open Source",
+      "date": "2026-04-14",
+      "impact": 3,
+      "capability": "Open MoE with 3B active parameters aimed at agentic coding",
+      "why": "Qwen released a sparse open model that the team positioned as competitive with much larger dense models on agentic coding.",
+      "highlights": [
+        "35B total parameters, 3B active",
+        "Multimodal thinking and non-thinking modes",
+        "Weights on Hugging Face and ModelScope; API name Qwen3.6-Flash"
+      ],
+      "sourceUrl": "https://qwen.ai/blog?id=qwen3.6-35b-a3b",
+      "sourceLabel": "Qwen announcement"
+    },
+    {
+      "id": "arc-agi-3",
+      "title": "ARC-AGI-3",
+      "lab": "ARC Prize",
+      "category": "Benchmarks",
+      "date": "2026-03-25",
+      "impact": 5,
+      "capability": "Interactive agent benchmark with no instructions, rules, or stated goals",
+      "why": "ARC-AGI-3 moved the series from static puzzles to hundreds of environments where an agent must explore and infer the goal.",
+      "highlights": [
+        "Humans score 100%; ARC Prize reported frontier AI at 0.51% at launch",
+        "ARC Prize 2026 launched with a prize pool of more than $2 million",
+        "Public games can be played in the browser or through an API"
+      ],
+      "sourceUrl": "https://arcprize.org/blog/arc-agi-3-launch",
+      "sourceLabel": "ARC Prize announcement"
+    },
+    {
+      "id": "nvidia-vera-rubin",
+      "title": "Vera Rubin platform",
+      "lab": "NVIDIA",
+      "category": "Hardware/Compute",
+      "date": "2026-03-16",
+      "impact": 5,
+      "capability": "Seven new chips in production for AI-factory training and agentic inference",
+      "why": "NVIDIA's GTC platform announcement set the next rack-scale stack after Blackwell, including Rubin GPUs and Groq 3 inference accelerators.",
+      "highlights": [
+        "Vera Rubin NVL72 integrates 72 Rubin GPUs and 36 Vera CPUs",
+        "NVIDIA claims up to 10x higher inference throughput per watt versus Blackwell",
+        "Platform also includes Groq 3 LPX, BlueField-4, and Spectrum-6 racks"
+      ],
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-vera-rubin-platform",
+      "sourceLabel": "NVIDIA newsroom"
+    },
+    {
+      "id": "nvidia-groot-n17",
+      "title": "GR00T N1.7 and Isaac Lab 3.0",
+      "lab": "NVIDIA",
+      "category": "Robotics & Physical AI",
+      "date": "2026-03-16",
+      "impact": 4,
+      "capability": "Commercially licensed humanoid model plus a faster robot-learning stack",
+      "why": "At GTC, NVIDIA moved GR00T toward production licensing and previewed GR00T N2 for later in the year.",
+      "highlights": [
+        "GR00T N1.7 available in early access with commercial licensing",
+        "Isaac Lab 3.0 early access on the Newton physics engine",
+        "GR00T N2 previewed, with availability slated by the end of 2026"
+      ],
+      "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Global-Robotics-Leaders-Take-Physical-AI-to-the-Real-World/default.aspx",
+      "sourceLabel": "NVIDIA press release"
+    },
+    {
+      "id": "figure-helix-02",
+      "title": "Helix 02",
+      "lab": "Figure",
+      "category": "Robotics & Physical AI",
+      "date": "2026-01-27",
+      "impact": 4,
+      "capability": "Single neural system controlling a humanoid's full body from onboard sensors",
+      "why": "Helix 02 extended Figure's pixel-to-action control from the upper body to walking, manipulation, and balance as one system.",
+      "highlights": [
+        "Figure demonstrated a four-minute autonomous dishwasher unload and reload",
+        "System 0 whole-body controller trained on more than 1,000 hours of human motion",
+        "Uses Figure 03 tactile sensing and palm cameras for finer manipulation"
+      ],
+      "sourceUrl": "https://www.figure.ai/news/helix-02",
+      "sourceLabel": "Figure announcement"
+    },
+    {
+      "id": "frontiermath-open-problems",
+      "title": "FrontierMath: Open Problems",
+      "lab": "Epoch AI",
+      "category": "Benchmarks",
+      "date": "2026-01-27",
+      "impact": 3,
+      "capability": "Pilot benchmark of unsolved research math problems with programmatic checks",
+      "why": "Epoch AI released 14 open problems that professional mathematicians had tried and failed to solve, so a verified AI solution would be a real advance.",
+      "highlights": [
+        "Pilot set of 14 problems",
+        "At release, Epoch said none were known to be solved by humans or AI",
+        "Candidate solutions can be checked by verifier programs"
+      ],
+      "sourceUrl": "https://epochai.substack.com/p/introducing-frontiermath-open-problems",
+      "sourceLabel": "Epoch AI announcement"
+    },
+    {
+      "id": "nvidia-groot-n16",
+      "title": "GR00T N1.6 and Cosmos open models",
+      "lab": "NVIDIA",
+      "category": "Robotics & Physical AI",
+      "date": "2026-01-05",
+      "impact": 4,
+      "capability": "Open humanoid vision-language-action model with full-body control",
+      "why": "At CES, NVIDIA released open robot models so developers could start from a generalist humanoid policy instead of training from scratch.",
+      "highlights": [
+        "Isaac GR00T N1.6 unlocks full-body humanoid control",
+        "Cosmos Transfer 2.5, Predict 2.5, and Reason 2 released as open models",
+        "Partners including Boston Dynamics and NEURA showed robots on the NVIDIA stack"
+      ],
+      "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Releases-New-Physical-AI-Models-as-Global-Partners-Unveil-Next-Generation-Robots/",
+      "sourceLabel": "NVIDIA press release"
+    }
+  ]
+}
